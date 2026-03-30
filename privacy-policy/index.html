@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JJAY — Privacy Policy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #1d1d1f;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+      background: #fff;
+    }
+    h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+    h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 8px; }
+    p, li { font-size: 16px; color: #333; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+    .subtitle { font-size: 14px; color: #86868b; margin-bottom: 32px; }
+    a { color: #007AFF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #000; color: #f5f5f7; }
+      p, li { color: #d1d1d6; }
+      .subtitle { color: #86868b; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Last updated: March 28, 2026</p>
+
+  <p>JJAY is a campus companion app for John Jay College of Criminal Justice students. This policy explains what data we collect, how we use it, and your rights.</p>
+
+  <h2>What Data We Collect</h2>
+  <ul>
+    <li><strong>Email address</strong> — used for account creation and authentication via Supabase Auth. Only <code>@jjay.cuny.edu</code> addresses are accepted.</li>
+    <li><strong>Professor reviews</strong> — reviews you submit are stored in our database and visible to other JJAY users.</li>
+    <li><strong>App preferences</strong> — your theme preference (light, dark, or system) is stored locally on your device.</li>
+  </ul>
+
+  <h2>What We Do NOT Collect</h2>
+  <ul>
+    <li>We do not track your location.</li>
+    <li>We do not collect device identifiers for advertising.</li>
+    <li>We do not sell or share your personal data with third parties.</li>
+    <li>We do not use analytics or crash reporting services.</li>
+  </ul>
+
+  <h2>How Data Is Stored</h2>
+  <ul>
+    <li>Account data and user-generated content are stored in <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a> (hosted on AWS).</li>
+    <li>Local preferences are stored on your device via AsyncStorage.</li>
+    <li>Authentication tokens are stored securely using Expo SecureStore.</li>
+  </ul>
+
+  <h2>Account Deletion</h2>
+  <p>You can delete your account at any time from the Profile tab in the app. Deletion permanently removes your email, reviews, and all associated data. This action cannot be undone.</p>
+
+  <h2>Campus Information</h2>
+  <ul>
+    <li>Academic calendar dates, events, facility hours, and professor information are sourced from publicly available John Jay College and CUNY resources.</li>
+    <li>Professor rating data is aggregated from public sources including RateMyProfessors.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For questions about this policy or data requests, contact us at <a href="mailto:support@jjay.app">support@jjay.app</a>.</p>
+</body>
+</html>
