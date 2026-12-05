@@ -31,42 +31,59 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Last updated: March 28, 2026</p>
+  <p class="subtitle">Last updated: December 5, 2026</p>
 
-  <p>JJAY is a campus companion app for John Jay College of Criminal Justice students. This policy explains what data we collect, how we use it, and your rights.</p>
+  <p>JJAY is an independent campus companion app built by a John Jay College student. It is not affiliated with, endorsed by, or maintained by John Jay College of Criminal Justice or the City University of New York. This policy explains what data the app collects, how it is used, and how to delete it. It applies to the iPhone and Android versions of the app.</p>
 
   <h2>What Data We Collect</h2>
   <ul>
-    <li><strong>Email address</strong> — used for account creation and authentication via Supabase Auth. Only <code>@jjay.cuny.edu</code> addresses are accepted.</li>
-    <li><strong>Professor reviews</strong> — reviews you submit are stored in our database and visible to other JJAY users.</li>
-    <li><strong>App preferences</strong> — your theme preference (light, dark, or system) is stored locally on your device.</li>
+    <li><strong>Email address</strong>: used to create and sign in to your account through Supabase Auth. Only CUNY addresses (<code>@login.cuny.edu</code>, <code>@jjay.cuny.edu</code>, <code>@stu-mail.jjay.cuny.edu</code>) are accepted.</li>
+    <li><strong>Guest accounts</strong>: you can join the group chat as a guest without an email. A guest account is an anonymous account with a random ID.</li>
+    <li><strong>Display name</strong>: the name you choose for the group chat. Other chat users can see it.</li>
+    <li><strong>Chat messages and reactions</strong>: messages, replies, GIFs and reactions you send in the group chat. Other chat users can see them.</li>
+    <li><strong>Professor reviews</strong>: reviews you write are stored and shown to other JJAY users without your name or email.</li>
+    <li><strong>Reports and blocks</strong>: when you report a message or review, we keep the report and a copy of the reported text so it can be moderated. We also store the users you block, and any mutes or bans placed on an account.</li>
+    <li><strong>Feedback</strong>: messages you send with Send Feedback, together with the app version, platform and OS version. If you send feedback without an account, you can choose to leave an email address so we can reply.</li>
+    <li><strong>On your device only</strong>: your theme setting and other app preferences are stored on your device. Sign-in tokens are kept in the device's secure storage.</li>
+  </ul>
+
+  <h2>Services That Process Data for JJAY</h2>
+  <p>We don't sell or share your data. Three services process parts of it so the app can work:</p>
+  <ul>
+    <li><strong>Supabase</strong> hosts the database and accounts. Everything listed above is stored there.</li>
+    <li><strong>OpenAI</strong> screens the text of chat messages, display names and professor reviews for harassment, hate speech and threats before they are posted. Only the text is sent; your email, account ID and display name are not attached to it.</li>
+    <li><strong>KLIPY</strong> powers GIF search in chat, and only when you open the GIF picker. KLIPY receives what you type into GIF search, your device's IP address, and a random ID created on your device for that purpose. That ID is not your JJAY account ID, so your GIF searches are not linked to your account or email.</li>
   </ul>
 
   <h2>What We Do NOT Collect</h2>
   <ul>
     <li>We do not track your location.</li>
-    <li>We do not collect device identifiers for advertising.</li>
-    <li>We do not sell or share your personal data with third parties.</li>
+    <li>We do not collect advertising identifiers or show ads.</li>
     <li>We do not use analytics or crash reporting services.</li>
+    <li>We do not sell your personal data or share it with anyone beyond the services above.</li>
   </ul>
 
-  <h2>How Data Is Stored</h2>
+  <h2>How Data Is Stored and Kept</h2>
   <ul>
-    <li>Account data and user-generated content are stored in <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a> (hosted on AWS).</li>
-    <li>Local preferences are stored on your device via AsyncStorage.</li>
-    <li>Authentication tokens are stored securely using Expo SecureStore.</li>
+    <li>Account data and the content you post are stored with Supabase (hosted on AWS), which processes it on our behalf. All traffic between the app and our servers is encrypted (HTTPS).</li>
+    <li>Group chat messages are deleted automatically 30 days after they are sent.</li>
+    <li>A copy of reported content is kept for moderation after the message itself expires. It is deleted when the account that wrote it is deleted.</li>
   </ul>
 
   <h2>Account Deletion</h2>
-  <p>You can delete your account at any time from the Profile tab in the app. Deletion permanently removes your email, reviews, and all associated data. This action cannot be undone.</p>
+  <p>You can delete your account at any time in the app: Profile tab, then Delete Account (or Delete Guest Account). Deletion permanently removes your account, email, display name, reviews, chat messages and reactions, reports you filed or that were filed on your content, blocks, and feedback sent from your account. This cannot be undone.</p>
+  <p>You can also ask us to delete your account without the app. See <a href="../delete-account/">Delete your JJAY account</a>.</p>
 
   <h2>Campus Information</h2>
   <ul>
     <li>Academic calendar dates, events, facility hours, and professor information are sourced from publicly available John Jay College and CUNY resources.</li>
-    <li>Professor rating data is aggregated from public sources including RateMyProfessors.</li>
+    <li>Professor rating summaries are aggregated from public sources including RateMyProfessors.</li>
   </ul>
 
+  <h2>Children</h2>
+  <p>JJAY is meant for college students and is not directed at children under 13.</p>
+
   <h2>Contact</h2>
-  <p>For questions about this policy or data requests, contact us at <a href="mailto:support@jjay.app">support@jjay.app</a>.</p>
+  <p>For questions about this policy or data requests, contact us at <a href="mailto:support@jjayapp.com">support@jjayapp.com</a>.</p>
 </body>
 </html>
